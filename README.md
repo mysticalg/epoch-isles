@@ -49,3 +49,5 @@ Campaigns autosave to browser-local storage. They are specific to the browser an
 This is a bounded Stone/Bronze/Iron Age prototype with AI opposition, 141 traversable land hexes, 12 designated city sites, and city-based sieges. Multiplayer, later industrial ages and rail are not implemented. Original classic-game assets are not included.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
