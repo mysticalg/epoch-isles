@@ -47,3 +47,5 @@ The repository contains the game source directly at its root. `assets/` contains
 Campaigns autosave to browser-local storage. They are specific to the browser and site origin: saves from another host do not automatically transfer to GitHub Pages. No offline time passes. Clearing site data removes the local save.
 
 This is a bounded Stone/Bronze/Iron Age prototype with AI opposition, 141 traversable land hexes, 12 designated city sites, and city-based sieges. Multiplayer, later industrial ages and rail are not implemented. Original classic-game assets are not included.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
